@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — The Thronekeeper</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f0f10;
+    --ink-2: #3a3a3f;
+    --ink-3: #7a7a85;
+    --surface: #ffffff;
+    --surface-2: #f5f5f7;
+    --border: #e4e4e8;
+    --accent: #5865F2;
+    --accent-soft: #eef0fe;
+    --accent-dark: #3d4bdb;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--ink);
+    background: var(--surface);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 0 2rem;
+  }
+
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 0 2.5rem;
+  }
+
+  .bot-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 1.25rem;
+  }
+
+  .bot-badge svg {
+    width: 14px;
+    height: 14px;
+    fill: currentColor;
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    letter-spacing: -0.02em;
+  }
+
+  .meta {
+    font-size: 14px;
+    color: var(--ink-3);
+  }
+
+  .meta span {
+    display: inline-block;
+    margin-right: 1.5rem;
+  }
+
+  .layout {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 2rem;
+  }
+
+  .sidebar p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    margin-bottom: 0.75rem;
+  }
+
+  .sidebar nav a {
+    display: block;
+    font-size: 13px;
+    color: var(--ink-2);
+    text-decoration: none;
+    padding: 4px 0;
+    border-left: 2px solid transparent;
+    padding-left: 12px;
+    margin-left: -12px;
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  .sidebar nav a:hover {
+    color: var(--accent);
+    border-left-color: var(--accent);
+  }
+
+  .content section {
+    margin-bottom: 3rem;
+  }
+
+  .content section:last-child {
+    margin-bottom: 0;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    color: var(--ink-2);
+    margin-bottom: 1rem;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    list-style: none;
+    margin: 0.75rem 0 1rem;
+  }
+
+  ul li {
+    color: var(--ink-2);
+    padding: 4px 0 4px 1.25rem;
+    position: relative;
+    font-size: 15px;
+  }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.5;
+  }
+
+  .callout {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    padding: 1rem 1.25rem;
+    margin: 1.25rem 0;
+  }
+
+  .callout p {
+    font-size: 14px;
+    color: var(--accent-dark);
+    margin: 0;
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 14px;
+  }
+
+  .data-table th {
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .data-table td {
+    padding: 10px 12px;
+    color: var(--ink-2);
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  .data-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  .data-table tr:nth-child(even) td {
+    background: var(--surface-2);
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 3rem 0;
+  }
+
+  footer {
+    background: var(--surface-2);
+    border-top: 1px solid var(--border);
+    padding: 2rem;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 13px;
+    color: var(--ink-3);
+    margin: 0;
+  }
+
+  footer a { color: var(--accent); text-decoration: none; }
+
+  @media (max-width: 680px) {
+    .layout {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      padding-top: 2rem;
+    }
+    .sidebar {
+      position: static;
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+    }
+    h1 { font-size: 2rem; }
+    .data-table { font-size: 13px; }
+    .data-table th, .data-table td { padding: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="bot-badge">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057.1 18.08.11 18.1.132 18.115a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
+      Discord Bot
+    </div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <span>The Thronekeeper</span>
+      <span>Last updated: June 2026</span>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <p>On this page</p>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#what-we-collect">What we collect</a>
+      <a href="#what-we-dont">What we don't collect</a>
+      <a href="#how-its-stored">How it's stored</a>
+      <a href="#third-parties">Third parties</a>
+      <a href="#your-rights">Your rights</a>
+      <a href="#children">Children</a>
+      <a href="#changes">Changes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <section id="overview">
+      <div class="section-label">Overview</div>
+      <h2>Our approach to privacy</h2>
+      <p>The Thronekeeper is a Discord bot built for community engagement. We collect only the minimum data needed to make its features work — nothing more. We don't sell data, serve ads, or share your information with anyone except where strictly necessary to operate the Bot (such as passing AI prompts to OpenAI).</p>
+      <div class="callout">
+        <p>We never read or store the content of your messages. Message counting is done by incrementing a number — the text itself is never logged or saved.</p>
+      </div>
+    </section>
+
+    <section id="what-we-collect">
+      <div class="section-label">Data collection</div>
+      <h2>What we collect</h2>
+      <p>The following data is collected and stored in JSON files on a private server:</p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Why</th>
+            <th>How long</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Your Discord user ID</td>
+            <td>To identify you in leaderboards and stats</td>
+            <td>Until you request deletion</td>
+          </tr>
+          <tr>
+            <td>Message count (number only)</td>
+            <td>Weekly and lifetime chat leaderboards</td>
+            <td>Weekly data cleared each Monday; lifetime kept indefinitely</td>
+          </tr>
+          <tr>
+            <td>Voice channel time (minutes)</td>
+            <td>Activity score and leaderboards</td>
+            <td>Same as above</td>
+          </tr>
+          <tr>
+            <td>Game name and session duration</td>
+            <td>Most played games leaderboard</td>
+            <td>Same as above</td>
+          </tr>
+          <tr>
+            <td>Warning records</td>
+            <td>Moderation history for server admins</td>
+            <td>Until deleted by a server admin</td>
+          </tr>
+          <tr>
+            <td>Server config (role/channel IDs)</td>
+            <td>Auto-role, welcome messages, leaderboard channel</td>
+            <td>Until reconfigured or bot is removed</td>
+          </tr>
+          <tr>
+            <td>AI conversation history</td>
+            <td>Context for follow-up questions in !ask</td>
+            <td>In memory only — cleared on bot restart or via !clearmemory</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="what-we-dont">
+      <div class="section-label">What we don't do</div>
+      <h2>What we don't collect</h2>
+      <ul>
+        <li>The content of any messages you send</li>
+        <li>Your email address, phone number, or any personal identifiers beyond your Discord user ID</li>
+        <li>Your IP address or location</li>
+        <li>Payment information of any kind</li>
+        <li>Data from servers the Bot has not been added to</li>
+        <li>Direct messages sent to other users</li>
+      </ul>
+    </section>
+
+    <section id="how-its-stored">
+      <div class="section-label">Storage</div>
+      <h2>How your data is stored</h2>
+      <p>All data is stored in plain JSON files on a private cloud server. The server is password and SSH-key protected and not publicly accessible.</p>
+      <p>Data is not encrypted at rest beyond the server's own access controls. We do not use databases, analytics platforms, or cloud storage services to hold your data.</p>
+      <p>Weekly stats are automatically merged into lifetime totals every Monday and the weekly records are then deleted. Old weekly data is not retained.</p>
+    </section>
+
+    <section id="third-parties">
+      <div class="section-label">Third parties</div>
+      <h2>Third-party services</h2>
+      <p>The Bot integrates with the following third-party services. When you use related commands, your data is subject to their privacy policies:</p>
+
+      <ul>
+        <li><strong>OpenAI</strong> — when you use <code>!ask</code> or <code>!imagine</code>, your message content is sent to OpenAI's API. See <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI's Privacy Policy</a>.</li>
+        <li><strong>YouTube (via yt-dlp)</strong> — when you use <code>!play</code>, the Bot fetches audio stream data from YouTube. No personal data is sent to YouTube on your behalf.</li>
+        <li><strong>Discord</strong> — the Bot operates within Discord's platform. Discord's own <a href="https://discord.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> governs all data Discord itself holds about you.</li>
+      </ul>
+
+      <p>We have no control over how these third parties handle data once it reaches them.</p>
+    </section>
+
+    <section id="your-rights">
+      <div class="section-label">Your rights</div>
+      <h2>Your rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li>Request a copy of the data we hold about you</li>
+        <li>Request deletion of your data at any time</li>
+        <li>Clear your AI conversation history yourself using <code>!clearmemory</code></li>
+        <li>Opt out by simply not using the Bot's commands — passive data (such as message counts) is only collected when you send messages in a server where the Bot is active</li>
+      </ul>
+      <p>To make a data request or deletion request, contact the Bot operator through the Discord server where you use the Bot. We will action deletion requests within a reasonable timeframe.</p>
+      <div class="callout">
+        <p>If you are based in the UK or EU, you have additional rights under UK GDPR and GDPR respectively, including the right to lodge a complaint with a supervisory authority.</p>
+      </div>
+    </section>
+
+    <section id="children">
+      <div class="section-label">Age</div>
+      <h2>Children</h2>
+      <p>The Bot is intended for use on Discord, which requires users to be at least 13 years old. We do not knowingly collect data from anyone under 13. If you believe a child under 13 has used the Bot, please contact us and we will delete their data promptly.</p>
+    </section>
+
+    <section id="changes">
+      <div class="section-label">Updates</div>
+      <h2>Changes to this policy</h2>
+      <p>We may update this Privacy Policy from time to time. The date at the top of this page reflects the most recent revision. We recommend checking back periodically. Continued use of the Bot after changes are posted constitutes acceptance of the updated policy.</p>
+    </section>
+
+    <hr class="divider">
+
+    <section id="contact">
+      <div class="section-label">Contact</div>
+      <h2>Get in touch</h2>
+      <p>If you have any questions about this Privacy Policy, or wish to exercise your data rights, please contact the Bot operator through the Discord server where you use The Thronekeeper.</p>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <p>© 2026 The Thronekeeper &nbsp;·&nbsp; <a href="https://jdraycott17-cell.github.io/thronekeeper-terms">Terms of Service</a> &nbsp;·&nbsp; Not affiliated with <a href="https://discord.com" target="_blank" rel="noopener">Discord</a> or <a href="https://openai.com" target="_blank" rel="noopener">OpenAI</a></p>
+</footer>
+
+</body>
+</html>
